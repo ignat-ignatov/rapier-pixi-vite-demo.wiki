@@ -22,8 +22,8 @@ Before starting, ensure you have **Node.js** (v18 or higher) installed on your s
 Open your terminal, navigate to your work directory, and initialize a fresh Vite JavaScript project:
 
 ```bash
-npm create vite@latest shape-stacker-v1 -- --template vanilla
-cd shape-stacker-v1
+npm create vite@latest rapier-pixi-vite-demo -- --template vanilla
+cd rapier-pixi-vite-demo
 
 ```
 
