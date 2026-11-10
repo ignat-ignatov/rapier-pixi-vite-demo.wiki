@@ -6,12 +6,12 @@ This guide assumes **zero prior experience** with WebAssembly physics engines. B
 
 ## 📑 Table of Contents
 
-1. [[Prerequisites & Initializing the Project]
-2. [[Installing Dependencies]
-3. [[Understanding the Physics vs. Graphics Architecture]
-4. [Creating the Configuration (`src/config.js`)]
-5. [Initializing the Pixi.js Renderer (`src/core/renderer.js`)]
-6. [Initializing Rapier WASM Physics (`src/core/physics.js`)]
+1. Prerequisites & Initializing the Project
+2. Installing Dependencies
+3. Understanding the Physics vs. Graphics Architecture
+4. Creating the Configuration (`src/config.js`)
+5. Initializing the Pixi.js Renderer (`src/core/renderer.js`)
+6. Initializing Rapier WASM Physics (`src/core/physics.js`)
 
 ---
 
