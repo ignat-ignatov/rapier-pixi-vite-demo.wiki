@@ -8,19 +8,19 @@ This guide was built from the ground up to serve as an approachable, beginner-fr
 
 We've split the technical deep-dive into three structured, step-by-step learning modules:
 
-### ⚙️ [Module 1: Architecture, Setup & World Initialization](./Module-1:-Project-Setup,-Architecture-&-World-Initialization)
+### ⚙️ Module 1: Architecture, Setup & World Initialization
 * Understanding the separation between Physics (Meters) and Renderers (Pixels)
 * Project setup with Vite, Pixi.js v8, and `@dimforge/rapier2d-compat`
 * Setting up the Pixels-Per-Meter scale ratio (`config.js`)
 * Initializing the Rapier WASM World and Pixi Stage
 
-### 🔄 [Module 2: The Game Loop, Object Spawning & Spatial Cleanup](./Module-2:-The-Game-Loop,-Object-Spawning-&-Spatial-Cleanup)
+### 🔄 Module 2: The Game Loop, Object Spawning & Spatial Cleanup
 * How the continuous ticker frame loop operates (~60 FPS)
 * Synchronizing physics translation/rotation to visual graphics
 * Dynamic body spawning on user click events
 * Spatial boundary detection and dual-cleanup memory management (Despawning)
 
-### 🖱️ [Module 3: Pointer Dragging, Kinematic Bodies & UI Layering](./Module-3:-Pointer-Dragging,-Kinematic-Bodies-&-UI-Layering)
+### 🖱️ Module 3: Pointer Dragging, Kinematic Bodies & UI Layering
 * Interactive pointer grabbing without fighting physics engines
 * Switching rigid bodies between `Dynamic` and `KinematicPositionBased`
 * Building a HUD stats overlay and modal window in Pixi
